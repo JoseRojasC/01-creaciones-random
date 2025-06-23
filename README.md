@@ -1,4 +1,4 @@
 # Desafio Page
 <ul>
-<li>https://joserojasc.github.io/Desafio_MediaQueries/</li>
+<li>https://joserojasc.github.io/html-manga-template/</li>
 </ul>
