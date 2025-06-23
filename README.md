@@ -1,3 +1,3 @@
 Deploy
 
-https://joserojasc.github.io/Desafio_JavaScript/
+https://joserojasc.github.io/js-disc-yamashita/
