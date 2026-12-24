@@ -1,0 +1,86 @@
+:root {
+  --cielo: #1339a6;
+  --letrero: #ffd93b;
+  --texto: #ffffff;
+  --suave: #cdd9ff;
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.5rem, 6vw, 4.5rem);
+  padding: clamp(1.5rem, 5vw, 4rem);
+  background: var(--cielo);
+  color: var(--texto);
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+header, main, footer { width: 100%; max-width: 1100px; margin-inline: auto; }
+
+h1 {
+  color: var(--letrero);
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+header p { margin-top: 1rem; font-size: 1.125rem; color: var(--suave); }
+
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: clamp(2rem, 4vw, 3rem);
+}
+
+.obra { color: inherit; text-decoration: none; }
+.obra h2 { margin-top: 1.25rem; font-size: 1.5rem; line-height: 1.2; }
+.obra p { margin-top: 0.25rem; color: var(--suave); }
+.obra:hover h2, .obra:focus-visible h2 { color: var(--letrero); text-decoration: underline; text-underline-offset: 0.2em; }
+
+.caratula { position: relative; display: block; aspect-ratio: 1; }
+.caratula img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease-out;
+}
+
+/* El disco se asoma detrás de la carátula */
+.vinilo::before {
+  content: "";
+  position: absolute;
+  inset: 4%;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--letrero) 0 15%, #111 15.5% 40%, #2a2a2a 40.5% 41%, #111 41.5% 54%, #2a2a2a 54.5% 55%, #111 55.5%);
+  transition: transform 0.25s ease-out;
+}
+.vinilo img { width: 86%; height: 86%; top: 7%; }
+.vinilo::before { left: 12%; right: 0; top: 6%; bottom: 6%; }
+
+.cartel img { object-position: 50% 0; }
+
+/* Tres tomos abiertos en abanico */
+.abanico img { position: absolute; width: 56%; height: 84%; top: 8%; left: 22%; transform-origin: 50% 100%; }
+.abanico img:nth-child(1) { transform: rotate(-14deg); }
+.abanico img:nth-child(2) { transform: rotate(14deg); }
+
+.obra:hover .vinilo::before, .obra:focus-visible .vinilo::before { transform: rotate(40deg) translateX(2%); }
+.obra:hover .abanico img:nth-child(1), .obra:focus-visible .abanico img:nth-child(1) { transform: rotate(-19deg); }
+.obra:hover .abanico img:nth-child(2), .obra:focus-visible .abanico img:nth-child(2) { transform: rotate(19deg); }
+
+a:focus-visible { outline: 3px solid var(--letrero); outline-offset: 8px; }
+
+footer { margin-top: auto; }
+footer a { color: var(--suave); text-underline-offset: 0.2em; }
+footer a:hover { color: var(--letrero); }
+
+@media (prefers-reduced-motion: reduce) {
+  .caratula img, .vinilo::before { transition: none; }
+}
