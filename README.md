@@ -1,3 +1,3 @@
 Deploy
 
-https://joserojasc.github.io/js-disc-yamashita/
+https://joserojasc.github.io/02-yamashita-disco/
