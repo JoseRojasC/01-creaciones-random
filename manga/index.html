@@ -1,145 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mangas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mangas · José Rojas</title>
+    <meta name="description" content="Un estante con ocho mangas que se sacan, se abren y se hojean de derecha a izquierda." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Major+Mono+Display&display=swap"
-      rel="stylesheet"
-    />
-    <script
-      src="https://kit.fontawesome.com/bddaeef157.js"
-      crossorigin="anonymous"
-    ></script>
-    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
   </head>
   <body>
-    <div class="container">
-      <header class="header">
-        <div class="title">MANGAS <i class="fas fa-bars"></i></div>
-        <nav>
-          <ul>
-            <li>
-              <a href="#"> Inicio</a>
-            </li>
-            <li>
-              <a href="#"> Catálogo</a>
-            </li>
-            <li>
-              <a href="#"> Ofertas</a>
-            </li>
-            <li>
-              <a href="#"> Contacto</a>
-            </li>
-          </ul>
-        </nav>
-      </header>
-      <main class="main-content">
-        <div class="barra">
-          <label for="order-select"><strong>Ordenar por:</strong></label>
-          <select id="order-select">
-            <option value="mayor">Precio: mayor a menor</option>
-            <option value="menor">Precio: menor a mayor</option>
-            <option value="popularidad">Popularidad</option>
-          </select>
-        </div>
-        <div class="container-card">
-          <div class="card">
-            <h2>Noragami</h2>
-            <img src="./assets/img/noragami.jpg" alt="Noragami" />
-            <a
-              href="https://www.amazon.com/-/es/Adachitoka/dp/164651713X"
-              target="_blank"
-              class="buy-button"
-              >Ver más</a
-            >
-          </div>
-          <div class="card">
-            <h2>Tokyo Ghoul</h2>
-            <img src="./assets/img/tokyoghoul.jpg" alt="Tokyo" />
-            <a
-              href="https://www.amazon.com/-/es/Sui-Ishida/dp/1974707423/ref=sr_1_1"
-              target="_blank"
-              class="buy-button"
-              >Ver más</a
-            >
-          </div>
-          <div class="card">
-            <h2>Slam Dunk</h2>
-            <img src="./assets/img/slamdunk.jpg" alt="Slam Dunk" />
-            <a
-              href="https://articulo.mercadolibre.cl/MLC-2001187702-manga-slam-dunk-10-ivrea-espana-_JM#position=30&search_layout=stack&type=item&tracking_id=f96d621d-d4a5-472e-b221-ee24ae0d4c9c"
-              target="_blank"
-              class="buy-button"
-              >Ver más</a
-            >
-          </div>
-          <div class="card">
-            <h2>Hunter x Hunter</h2>
-            <img src="./assets/img/hxh.jpg" alt="Hunter" />
-            <a
-              href="https://www.amazon.com/-/es/Yoshihiro-Togashi/dp/1421530686/ref=sr_1_1"
-              target="_blank"
-              class="buy-button"
-              >Ver más</a
-            >
-          </div>
-          <div class="card">
-            <h2>Jujutsu Kaisen</h2>
-            <img src="./assets/img/jujutsu.jpg" alt="Jujutsu" />
-            <a
-              href="https://www.amazon.com/-/es/Gege-Akutami/dp/1974722848/ref=sr_1_10"
-              target="_blank"
-              class="buy-button"
-              >Ver más</a
-            >
-          </div>
-          <div class="card">
-            <h2>Vagabond</h2>
-            <img src="./assets/img/vagabond.jpg" alt="Vagabond" />
-            <a
-              href="https://www.amazon.com/-/es/Takehiko-Inoue/dp/8416352372/ref=sr_1_1"
-              target="_blank"
-              class="buy-button"
-              >Ver más</a
-            >
-          </div>
-          <div class="card">
-            <h2>Yu Yu Hakusho</h2>
-            <img src="./assets/img/yuyu.jpg" alt="Yuyu" />
-            <a
-              href="https://www.amazon.com/-/es/Yoshihiro-Togashi/dp/841856248X/ref=sr_1_2"
-              target="_blank"
-              class="buy-button"
-              >Ver más</a
-            >
-          </div>
-          <div class="card">
-            <h2>Boku No Hero</h2>
-            <img src="./assets/img/Boku.jpg" alt="Boku No Hero" />
-            <a
-              href="https://www.amazon.com/-/es/Kohei-Horikoshi/dp/1974743241/ref=sr_1_2"
-              target="_blank"
-              class="buy-button"
-              >Ver más</a
-            >
-          </div>
-        </div>
-        <div class="pagination">
-          <a href="#">&laquo;</a>
-          <a href="#" class="active">1</a>
-          <a href="#">2</a>
-          <a href="#">3</a>
-          <a href="#">&raquo;</a>
-        </div>
-      </main>
-      <footer class="footer">
-        <i class="fa-brands fa-instagram"></i>
-        <p>Todos los Derechos Reservados</p>
-      </footer>
-    </div>
+    <header class="cabecera">
+      <h1>Mangas</h1>
+      <p>Saca uno del estante y hojéalo. Se leen de derecha a izquierda, como en Japón.</p>
+    </header>
+
+    <main>
+      <ul class="estante" id="estante" aria-label="Estante de mangas"></ul>
+      <noscript><p class="aviso">Para sacar los mangas del estante hay que activar JavaScript.</p></noscript>
+    </main>
+
+    <footer class="pie">
+      <a href="../">Volver a Creaciones random</a>
+      <a href="https://github.com/JoseRojasC">José Rojas en GitHub</a>
+    </footer>
+
+    <dialog class="lectura" id="lectura" aria-labelledby="lectura-titulo">
+      <div class="fondo"></div>
+      <div class="barra">
+        <h2 id="lectura-titulo"></h2>
+        <button type="button" class="boton" id="guardar">Devolver al estante</button>
+      </div>
+      <div class="mesa">
+        <div class="saca" id="saca"></div>
+      </div>
+      <div class="controles">
+        <button type="button" class="boton" id="siguiente"></button>
+        <p id="pagina" aria-live="polite"></p>
+        <button type="button" class="boton" id="anterior">Atrás <span aria-hidden="true">→</span></button>
+      </div>
+    </dialog>
+
+    <script src="assets/js/mangas.js"></script>
+    <script src="assets/js/libro.js"></script>
   </body>
 </html>

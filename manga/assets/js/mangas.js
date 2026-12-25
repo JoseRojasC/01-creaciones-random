@@ -1,0 +1,108 @@
+// Lo que lleva cada libro. "lomo" es la parte de la portada que asoma en el lomo y
+// "foto" la que va en la viñeta, cuando no sirve la misma.
+const MANGAS = [
+  {
+    id: "noragami", titulo: "Noragami", japones: "ノラガミ", autor: "Adachitoka",
+    revista: "Monthly Shōnen Magazine", anos: "2010 a 2024", tomos: "27", numero: 26,
+    color: "#3a3f86", alto: 0.97, imagen: "noragami.jpg", lomo: "62% 30%",
+    premisa: "Yato es un dios sin templo ni fieles. Mientras junta para tener su propio santuario, acepta cualquier encargo por una moneda de cinco yenes.",
+    personajes: [
+      ["Yato", "El dios callejero. Anda siempre con buzo y un pañuelo al cuello."],
+      ["Hiyori Iki", "Estudiante que lo salva de un accidente y desde entonces se sale de su cuerpo."],
+      ["Yukine", "El espíritu de un niño que se transforma en su espada."],
+    ],
+    portada: "El de la portada es el tomo 26.",
+    enlace: "https://www.amazon.com/-/es/Adachitoka/dp/164651713X", tienda: "Amazon",
+  },
+  {
+    id: "tokyo-ghoul", titulo: "Tokyo Ghoul", japones: "東京喰種", autor: "Sui Ishida",
+    revista: "Weekly Young Jump", anos: "2011 a 2018", tomos: "14 + 16", numero: 16,
+    color: "#2a2a31", alto: 0.94, imagen: "tokyoghoul.jpg", lomo: "38% 45%",
+    premisa: "Ken Kaneki sobrevive a una cita con una ghoul y despierta convertido a medias en uno. Ahora solo puede alimentarse de carne humana.",
+    personajes: [
+      ["Ken Kaneki", "Universitario tímido y buen lector, atrapado entre los dos mundos."],
+      ["Touka Kirishima", "Ghoul que atiende el café Anteiku, donde los suyos se refugian."],
+      ["Rize Kamishiro", "La ghoul de la cita. Los órganos que le trasplantan a Kaneki son de ella."],
+    ],
+    portada: "El de la portada es el tomo 16 de Tokyo Ghoul:re, la segunda parte y el final de la historia.",
+    enlace: "https://www.amazon.com/-/es/Sui-Ishida/dp/1974707423/ref=sr_1_1", tienda: "Amazon",
+  },
+  {
+    id: "slam-dunk", titulo: "Slam Dunk", japones: "スラムダンク", autor: "Takehiko Inoue",
+    revista: "Weekly Shōnen Jump", anos: "1990 a 1996", tomos: "31", numero: 10,
+    color: "#a8480c", alto: 1, imagen: "slamdunk.jpg", lomo: "62% 47%",
+    premisa: "Hanamichi Sakuragi entra al equipo de básquetbol de Shohoku para impresionar a una compañera. No sabe jugar, pero tiene un talento enorme.",
+    personajes: [
+      ["Hanamichi Sakuragi", "El pelirrojo buscapleitos que se cree un genio."],
+      ["Kaede Rukawa", "La estrella de primer año y su rival en todo."],
+      ["Takenori Akagi", "El capitán. Sueña con llegar al campeonato nacional."],
+    ],
+    portada: "El de la portada es el tomo 10 de la edición de Ivrea, que reparte la historia en menos tomos que la original.",
+    enlace: "https://articulo.mercadolibre.cl/MLC-2001187702-manga-slam-dunk-10-ivrea-espana-_JM", tienda: "Mercado Libre",
+  },
+  {
+    id: "hunter-x-hunter", titulo: "Hunter x Hunter", japones: "ハンター×ハンター", autor: "Yoshihiro Togashi",
+    revista: "Weekly Shōnen Jump", anos: "Desde 1998", tomos: "39", numero: 26,
+    color: "#bd2f17", alto: 0.95, imagen: "hxh.jpg", lomo: "52% 32%",
+    premisa: "Gon deja su isla para dar el examen de cazador, el mismo que aprobó su padre. Quiere encontrarlo y entender por qué prefirió esa vida.",
+    personajes: [
+      ["Gon Freecss", "Un niño del bosque, terco y curioso."],
+      ["Killua Zoldyck", "Heredero de una familia de asesinos que solo quiere un amigo."],
+      ["Kurapika", "El último de su clan. Busca a quienes lo exterminaron."],
+    ],
+    portada: "El de la portada es el tomo 26. La serie sigue abierta, con pausas largas.",
+    enlace: "https://www.amazon.com/-/es/Yoshihiro-Togashi/dp/1421530686/ref=sr_1_1", tienda: "Amazon",
+  },
+  {
+    id: "jujutsu-kaisen", titulo: "Jujutsu Kaisen", japones: "呪術廻戦", autor: "Gege Akutami",
+    revista: "Weekly Shōnen Jump", anos: "2018 a 2024", tomos: "30", numero: 11,
+    color: "#0f4a5a", alto: 0.98, imagen: "jujutsu.jpg", lomo: "52% 40%",
+    premisa: "Para salvar a sus amigos, Yuji Itadori se traga un dedo de Sukuna, el rey de las maldiciones. Queda con él adentro y entra a una escuela de hechiceros.",
+    personajes: [
+      ["Yuji Itadori", "Fuerte, de buen corazón y con un demonio de inquilino."],
+      ["Satoru Gojo", "Su profesor y el hechicero más poderoso."],
+      ["Kento Nanami", "Dejó la oficina para volver a la hechicería."],
+    ],
+    portada: "El de la portada es el tomo 11, en su edición japonesa.",
+    enlace: "https://www.amazon.com/-/es/Gege-Akutami/dp/1974722848/ref=sr_1_10", tienda: "Amazon",
+  },
+  {
+    id: "vagabond", titulo: "Vagabond", japones: "バガボンド", autor: "Takehiko Inoue",
+    revista: "Morning", anos: "1998 a 2015", tomos: "37", numero: 25,
+    color: "#1b5a8c", alto: 1, imagen: "vagabond.jpg", lomo: "38% 38%",
+    premisa: "La vida de Miyamoto Musashi, el espadachín que quiso ser invencible. Está basada en la novela Musashi, de Eiji Yoshikawa.",
+    personajes: [
+      ["Miyamoto Musashi", "Parte como un muchacho salvaje y aprende a dudar de su espada."],
+      ["Sasaki Kojirō", "Su gran rival. En esta versión es sordo."],
+      ["Matahachi Hon'iden", "Amigo de infancia que toma el camino fácil."],
+    ],
+    portada: "El de la portada es el tomo 25. La historia quedó en pausa en 2015, sin final.",
+    enlace: "https://www.amazon.com/-/es/Takehiko-Inoue/dp/8416352372/ref=sr_1_1", tienda: "Amazon",
+  },
+  {
+    id: "yu-yu-hakusho", titulo: "Yu Yu Hakusho", japones: "幽☆遊☆白書", autor: "Yoshihiro Togashi",
+    revista: "Weekly Shōnen Jump", anos: "1990 a 1994", tomos: "19", numero: 1,
+    color: "#136a37", alto: 0.99, imagen: "yuyu.jpg", lomo: "57% 12%", foto: "100% 6%",
+    premisa: "Yusuke Urameshi, el más peleador de su escuela, muere salvando a un niño. Nadie lo esperaba, así que lo devuelven a la vida como detective espiritual.",
+    personajes: [
+      ["Yusuke Urameshi", "Dispara energía con el dedo índice."],
+      ["Kazuma Kuwabara", "Su rival de barrio, y el más leal del grupo."],
+      ["Kurama y Hiei", "Dos demonios que pasan de enemigos a compañeros."],
+    ],
+    portada: "El de la portada es el tomo 1 de la edición kanzenban de Ivrea, que reparte la historia en menos tomos que la original.",
+    enlace: "https://www.amazon.com/-/es/Yoshihiro-Togashi/dp/841856248X/ref=sr_1_2", tienda: "Amazon",
+  },
+  {
+    id: "boku-no-hero", titulo: "Boku no Hero", japones: "僕のヒーローアカデミア", autor: "Kōhei Horikoshi",
+    revista: "Weekly Shōnen Jump", anos: "2014 a 2024", tomos: "42", numero: 37,
+    color: "#6d1520", alto: 0.95, imagen: "Boku.jpg", lomo: "50% 42%",
+    premisa: "Casi todos nacen con un poder, menos Izuku Midoriya. Hasta que el héroe más grande del mundo lo elige para heredarle el suyo.",
+    personajes: [
+      ["Izuku Midoriya", "Deku. Toma apuntes de todos los héroes."],
+      ["Katsuki Bakugō", "Amigo de infancia, explosivo en todo sentido."],
+      ["All Might", "El símbolo de la paz, con un secreto que cuidar."],
+    ],
+    portada: "El de la portada es el tomo 37.",
+    enlace: "https://www.amazon.com/-/es/Kohei-Horikoshi/dp/1974743241/ref=sr_1_2", tienda: "Amazon",
+  },
+];
